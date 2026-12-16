@@ -22,6 +22,7 @@ kernel_dtstree(
             "mediatek/**/*.dtsi",
             "mediatek/**/*.dts",
             "mediatek/**/*.dtso",
+            "mediatek/**/*.h",
         ],
         exclude = [
             "**/.*",
