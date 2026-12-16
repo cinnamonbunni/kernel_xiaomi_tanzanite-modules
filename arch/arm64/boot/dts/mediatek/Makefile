@@ -14,3 +14,4 @@ DTC_INCLUDE += $(dir $(obj))
 DTC_FLAGS += -@
 
 dtb-$(CONFIG_ARCH_MEDIATEK) += mt6789.dtb
+dtb-$(CONFIG_ARCH_MEDIATEK) += tanzanite.dtbo
